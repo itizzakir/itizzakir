@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/knight-walk.webp" alt="A knight walking to a castle" width="100%" />
+</p>
+
+<p align="center">
   <img src="assets/terminal.svg" alt="Animated terminal" width="100%" />
 </p>
 
