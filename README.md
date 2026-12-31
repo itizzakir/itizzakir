@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/knight-walk.webp" alt="A knight walking to a castle" width="100%" />
+  <img src="assets/knight-journey.webp" alt="A knight travelling from dawn to a castle at night" width="100%" />
 </p>
 
 <p align="center">
